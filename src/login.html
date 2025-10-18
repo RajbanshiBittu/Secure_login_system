@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | MyApp</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <div class="auth-container">
+    <div class="auth-box">
+      <h2>Welcome Back</h2>
+      <p>Login to continue</p>
+
+      <form id="loginForm">
+        <div class="input-group">
+          <input type="email" id="loginEmail" required />
+          <label for="loginEmail">Email</label>
+        </div>
+
+        <div class="input-group">
+          <input type="password" id="loginPassword" required />
+          <label for="loginPassword">Password</label>
+        </div>
+
+        <button type="submit" class="btn">Login</button>
+      </form>
+
+      <div id="loginMessage"></div>
+
+      <p class="switch-text">
+        Don’t have an account? <a href="signup.html">Sign up</a>
+      </p>
+    </div>
+  </div>
+
+  <script src="./script/login.script.js"></script>
+</body>
+</html>

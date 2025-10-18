@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sign Up | MyApp</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="auth-container">
+    <div class="auth-box">
+      <h2>Create Account</h2>
+      <p>Join us today!</p>
+
+      <form id="signupForm">
+        <div class="input-group">
+          <input type="text" id="signupName" required />
+          <label for="signupName">Full Name</label>
+        </div>
+
+        <div class="input-group">
+          <input type="email" id="signupEmail" required />
+          <label for="signupEmail">Email</label>
+        </div>
+
+        <div class="input-group">
+          <input type="password" id="signupPassword" required />
+          <label for="signupPassword">Password</label>
+        </div>
+
+        <button type="submit" class="btn">Sign Up</button>
+      </form>
+
+      <div id="signupMessage"></div>
+
+      <p class="switch-text">
+        Already have an account? <a href="login.html">Login</a>
+      </p>
+    </div>
+  </div>
+
+  <script src="../src/script/signup.script.js"></script>
+</body>
+</html>
